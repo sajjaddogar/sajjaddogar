@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm a Final-Year BS IT Student! 👋
 
-<!--
-**sajjaddogar/sajjaddogar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a final-year **Bachelor of Science in Information Technology (BS IT)** student with a strong academic foundation in programming, software development, and computer science fundamentals.
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Programming Languages:** C++, C#, Python, JavaScript
+- **Core Concepts:** Programming Fundamentals (PF), Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA)
+- **Database:** MySQL
+- **Artificial Intelligence:** AI Algorithms
+- **Web Technologies:** HTML, CSS, JavaScript
+
+### 🎯 My Goals
+
+- Improve my programming and problem-solving skills.
+- Build practical software development projects.
+- Explore Artificial Intelligence and Data Analytics.
+- Develop real-world technical skills.
+
+### 🚀 My Philosophy
+
+Learning by doing, building through practice, and improving every day!
